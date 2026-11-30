@@ -1,4 +1,4 @@
-var CACHE = "azz1427-v3-ec582d22";
+var CACHE = "azz1427-v3-7facca08";
 var CORE = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));
